@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Uni-MIMO: MATLAB code"
+version: "1.0"
+repository-code: "https://github.com/hatnhcmute/UniMIMO"
+license: MIT
+authors:
+  - family-names: Truong
+    given-names: Ngoc-Ha
+    orcid: "https://orcid.org/0009-0001-5296-8393"
+  - family-names: Truong
+    given-names: Son Ngoc
+  - family-names: Huynh-The
+    given-names: Thien
+preferred-citation:
+  type: article
+  title: "A Unified Deep Learning Framework for Reconfigurable MIMO Channel Estimation with Low Parameter and FLOP Cost"
+  authors:
+    - family-names: Truong
+      given-names: Ngoc-Ha
+    - family-names: Truong
+      given-names: Son Ngoc
+    - family-names: Huynh-The
+      given-names: Thien
+  journal: "Wireless Networks"
+  status: submitted

@@ -4,7 +4,9 @@ MATLAB code for the paper
 
 N.-H. Truong, S. N. Truong, T. Huynh-The, "A Unified Deep Learning Framework for
 Reconfigurable MIMO Channel Estimation with Low Parameter and FLOP Cost,"
-Wireless Networks.
+manuscript under review at Wireless Networks (Springer Nature).
+
+Repository: https://github.com/hatnhcmute/UniMIMO
 
 Uni-MIMO is a channel estimator for MIMO-OFDM in which one network (49,288
 parameters, 0.585 GFLOPs) serves the antenna configurations 2x2 to 8x8. The LS
@@ -139,6 +141,17 @@ src/layers/        custom layers used by the attention baselines
 tools/             checksums, dataset check, figures, packaging of results
 checksums/         reference checksums of Dataset_v2, Dataset_v3 and Dataset_v4
 ```
+
+## Citation
+
+If you use this code or the datasets it generates, please cite the paper above.
+The full reference will be added here when the paper is published. GitHub also
+shows the reference under "Cite this repository" (from `CITATION.cff`).
+
+## Contact
+
+- Thien Huynh-The (corresponding author), thienht@hcmute.edu.vn
+- Ngoc-Ha Truong, hatn@hcmute.edu.vn
 
 ## License
 
