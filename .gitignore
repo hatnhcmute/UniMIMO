@@ -1,0 +1,8 @@
+Dataset_v*/
+Results_v*/
+release/
+*_log_*.txt
+*.asv
+*.mat
+.DS_Store
+Thumbs.db
